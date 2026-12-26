@@ -1,0 +1,7 @@
+/dist/
+/PortraitEQ/@Resources/nowplaying.txt
+/PortraitEQ/@Resources/telemetry.txt
+/PortraitEQ/@Resources/weather.txt
+/PortraitEQ/@Resources/*.tmp
+/PortraitEQ/@Resources/cover_circle_[01].png
+/PortraitEQ/@Resources/cover_round_[01].png
