@@ -4,6 +4,18 @@ PortraitEQ is a Rainmeter theme for Windows with audio visualizers, a now-playin
 
 **[Download the Rainmeter installer](https://github.com/Sidharth-MH1998/portraitEQ_skin/releases/download/v3.0/PortraitEQ_3.0.rmskin)** · [All releases](https://github.com/Sidharth-MH1998/portraitEQ_skin/releases)
 
+## Screenshots
+
+**Starter layout in Aurora** with DualClock, the Wave visualizer, and AppDock.
+
+![PortraitEQ starter layout with a dual clock, a purple and blue Wave visualizer, and seven app shortcuts](docs/screenshots/starter-layout.png)
+
+**Circular and Mirrored in Mint** with a radial spectrum and mirrored frequency bars.
+
+![PortraitEQ Circular visualizer above the Mirrored visualizer, both in the green and blue Mint theme](docs/screenshots/circular-and-mirrored.png)
+
+Captured in Rainmeter with card mode enabled and sample track and spectrum data.
+
 ## Installation
 
 1. Install [Rainmeter](https://www.rainmeter.net/) 4.5.28 or newer.
