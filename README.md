@@ -14,7 +14,13 @@ PortraitEQ is a Rainmeter theme for Windows with audio visualizers, a now-playin
 
 ![PortraitEQ Circular visualizer above the Mirrored visualizer, both in the green and blue Mint theme](docs/screenshots/circular-and-mirrored.png)
 
-Captured in Rainmeter with card mode enabled and sample track and spectrum data.
+### Desktop cards
+
+**AppDock, BibleVerse, and SystemStats in Obsidian.** AppDock provides seven app shortcuts, BibleVerse displays the daily scripture, and SystemStats shows CPU, GPU, memory, and storage usage.
+
+![PortraitEQ in Obsidian showing the AppDock shortcut card, the BibleVerse card, and the SystemStats card](docs/screenshots/desktop-cards.png)
+
+Captured in Rainmeter with card mode enabled. The visualizers and SystemStats use sample data.
 
 ## Installation
 
