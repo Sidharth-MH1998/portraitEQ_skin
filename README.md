@@ -5,7 +5,7 @@ PortraitEQ is a Rainmeter theme for Windows with four audio visualizers, a media
 ## Install
 
 1. Install [Rainmeter](https://www.rainmeter.net/) 4.5.28 or newer.
-2. Open `PortraitEQ_3.0.rmskin` and click **Install**. Build the installer using the command below if you have the source files.
+2. Download [PortraitEQ_3.0.rmskin](https://github.com/Sidharth-MH1998/portraitEQ_skin/releases/download/v3.0/PortraitEQ_3.0.rmskin). Open it and click **Install**.
 3. In **Manage Rainmeter → Layouts**, select **PortraitEQ** and click **Load** to apply the starter layout. Save your current layout first if you want to restore it later. To add individual widgets to your existing layout, load them from the **Skins** tab.
 
 ## Customize
